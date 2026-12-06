@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>964</width>
+    <height>769</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Система сушки одежды</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Темно-синий фон всего приложения */
+QMainWindow {
+    background-color: #1e293b; 
+}
+
+/* Красивые рамки для блоков (Показания датчиков, Режим работы) */
+QGroupBox {
+    background-color: #2b3a4a; /* Чуть светлее фона окна */
+    border: 2px solid #475569;
+    border-radius: 8px;
+    margin-top: 20px; /* Отступ сверху, чтобы заголовок не обрезался */
+    padding-top: 15px;
+    font-weight: bold;
+}
+
+/* Заголовки рамок - белые и читаемые */
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    color: #ffffff; /* Белый текст */
+    left: 10px;
+}
+
+/* Все остальные надписи (Температура, Влажность) - белые */
+QLabel {
+    color: #ffffff; 
+    font-size: 14px;
+}
+
+/* Поля ввода - белые, чтобы туда можно было печатать */
+QLineEdit {
+    background-color: #ffffff; 
+    color: #000000; 
+    border-radius: 4px;
+    padding: 5px;
+}
+
+/* Кнопки - синие */
+QPushButton {
+    background-color: #3b82f6; 
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #2563eb; 
+}
+
+/* Журнал - темный с зеленым текстом */
+QListWidget {
+    background-color: #0f172a;
+    color: #4ade80; 
+    border: 1px solid #475569;
+    border-radius: 4px;
+}
+
+/* Кружочки режимов - белые */
+QRadioButton {
+    color: #ffffff; 
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QGroupBox" name="groupBox">
+      <property name="title">
+       <string>Показания датчиков</string>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item>
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>Температура:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLCDNumber" name="temp_input">
+         <property name="focusPolicy">
+          <enum>Qt::FocusPolicy::StrongFocus</enum>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>Влажность:</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLCDNumber" name="hum_input">
+         <property name="enabled">
+          <bool>true</bool>
+         </property>
+         <property name="focusPolicy">
+          <enum>Qt::FocusPolicy::StrongFocus</enum>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="title">
+       <string>Режим работы</string>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout">
+       <item>
+        <widget class="QRadioButton" name="radio_auto">
+         <property name="text">
+          <string>Автоматический</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QRadioButton" name="radio_manual">
+         <property name="text">
+          <string>Ручной</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QPushButton" name="btn_on">
+      <property name="text">
+       <string>Включить вентилятор</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <widget class="QPushButton" name="btn_off">
+      <property name="text">
+       <string>Выключить вентилятор</string>
+      </property>
+     </widget>
+    </item>
+    <item row="4" column="0">
+     <widget class="QListWidget" name="log_list"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
