@@ -16,9 +16,9 @@ from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
     QImage, QKeySequence, QLinearGradient, QPainter,
     QPalette, QPixmap, QRadialGradient, QTransform)
 from PySide6.QtWidgets import (QApplication, QGridLayout, QGroupBox, QLCDNumber,
-    QLabel, QListWidget, QListWidgetItem, QMainWindow,
-    QMenuBar, QPushButton, QRadioButton, QSizePolicy,
-    QStatusBar, QVBoxLayout, QWidget)
+    QLabel, QLineEdit, QListWidget, QListWidgetItem,
+    QMainWindow, QMenuBar, QPushButton, QRadioButton,
+    QSizePolicy, QStatusBar, QVBoxLayout, QWidget)
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -133,6 +133,26 @@ class Ui_MainWindow(object):
 
         self.verticalLayout.addWidget(self.radio_auto)
 
+        self.label_3 = QLabel(self.groupBox_2)
+        self.label_3.setObjectName(u"label_3")
+
+        self.verticalLayout.addWidget(self.label_3)
+
+        self.temp_threshold = QLineEdit(self.groupBox_2)
+        self.temp_threshold.setObjectName(u"temp_threshold")
+
+        self.verticalLayout.addWidget(self.temp_threshold)
+
+        self.label_4 = QLabel(self.groupBox_2)
+        self.label_4.setObjectName(u"label_4")
+
+        self.verticalLayout.addWidget(self.label_4)
+
+        self.hum_threshold = QLineEdit(self.groupBox_2)
+        self.hum_threshold.setObjectName(u"hum_threshold")
+
+        self.verticalLayout.addWidget(self.hum_threshold)
+
         self.radio_manual = QRadioButton(self.groupBox_2)
         self.radio_manual.setObjectName(u"radio_manual")
 
@@ -176,6 +196,8 @@ class Ui_MainWindow(object):
         self.label_2.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043b\u0430\u0436\u043d\u043e\u0441\u0442\u044c:", None))
         self.groupBox_2.setTitle(QCoreApplication.translate("MainWindow", u"\u0420\u0435\u0436\u0438\u043c \u0440\u0430\u0431\u043e\u0442\u044b", None))
         self.radio_auto.setText(QCoreApplication.translate("MainWindow", u"\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439", None))
+        self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0440\u043e\u0433 t \u00b0\u0421", None))
+        self.label_4.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0440\u043e\u0433 \u0432\u043b\u0430\u0436\u043d\u043e\u0441\u0442\u0438", None))
         self.radio_manual.setText(QCoreApplication.translate("MainWindow", u"\u0420\u0443\u0447\u043d\u043e\u0439", None))
         self.btn_on.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0432\u0435\u043d\u0442\u0438\u043b\u044f\u0442\u043e\u0440", None))
         self.btn_off.setText(QCoreApplication.translate("MainWindow", u"\u0412\u044b\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0432\u0435\u043d\u0442\u0438\u043b\u044f\u0442\u043e\u0440", None))

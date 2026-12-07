@@ -133,6 +133,26 @@ QRadioButton {
         </widget>
        </item>
        <item>
+        <widget class="QLabel" name="label_3">
+         <property name="text">
+          <string>Порог t °С</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="temp_threshold"/>
+       </item>
+       <item>
+        <widget class="QLabel" name="label_4">
+         <property name="text">
+          <string>Порог влажности</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="hum_threshold"/>
+       </item>
+       <item>
         <widget class="QRadioButton" name="radio_manual">
          <property name="text">
           <string>Ручной</string>
