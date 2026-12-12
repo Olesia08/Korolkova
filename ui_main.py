@@ -98,17 +98,6 @@ class Ui_MainWindow(object):
         self.groupBox.setObjectName(u"groupBox")
         self.verticalLayout_2 = QVBoxLayout(self.groupBox)
         self.verticalLayout_2.setObjectName(u"verticalLayout_2")
-        self.label = QLabel(self.groupBox)
-        self.label.setObjectName(u"label")
-
-        self.verticalLayout_2.addWidget(self.label)
-
-        self.temp_input = QLCDNumber(self.groupBox)
-        self.temp_input.setObjectName(u"temp_input")
-        self.temp_input.setFocusPolicy(Qt.FocusPolicy.StrongFocus)
-
-        self.verticalLayout_2.addWidget(self.temp_input)
-
         self.label_2 = QLabel(self.groupBox)
         self.label_2.setObjectName(u"label_2")
 
@@ -132,16 +121,6 @@ class Ui_MainWindow(object):
         self.radio_auto.setObjectName(u"radio_auto")
 
         self.verticalLayout.addWidget(self.radio_auto)
-
-        self.label_3 = QLabel(self.groupBox_2)
-        self.label_3.setObjectName(u"label_3")
-
-        self.verticalLayout.addWidget(self.label_3)
-
-        self.temp_threshold = QLineEdit(self.groupBox_2)
-        self.temp_threshold.setObjectName(u"temp_threshold")
-
-        self.verticalLayout.addWidget(self.temp_threshold)
 
         self.label_4 = QLabel(self.groupBox_2)
         self.label_4.setObjectName(u"label_4")
@@ -192,11 +171,9 @@ class Ui_MainWindow(object):
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"\u0421\u0438\u0441\u0442\u0435\u043c\u0430 \u0441\u0443\u0448\u043a\u0438 \u043e\u0434\u0435\u0436\u0434\u044b", None))
         self.groupBox.setTitle(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u043a\u0430\u0437\u0430\u043d\u0438\u044f \u0434\u0430\u0442\u0447\u0438\u043a\u043e\u0432", None))
-        self.label.setText(QCoreApplication.translate("MainWindow", u"\u0422\u0435\u043c\u043f\u0435\u0440\u0430\u0442\u0443\u0440\u0430:", None))
         self.label_2.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043b\u0430\u0436\u043d\u043e\u0441\u0442\u044c:", None))
         self.groupBox_2.setTitle(QCoreApplication.translate("MainWindow", u"\u0420\u0435\u0436\u0438\u043c \u0440\u0430\u0431\u043e\u0442\u044b", None))
         self.radio_auto.setText(QCoreApplication.translate("MainWindow", u"\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439", None))
-        self.label_3.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0440\u043e\u0433 t \u00b0\u0421", None))
         self.label_4.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0440\u043e\u0433 \u0432\u043b\u0430\u0436\u043d\u043e\u0441\u0442\u0438", None))
         self.radio_manual.setText(QCoreApplication.translate("MainWindow", u"\u0420\u0443\u0447\u043d\u043e\u0439", None))
         self.btn_on.setText(QCoreApplication.translate("MainWindow", u"\u0412\u043a\u043b\u044e\u0447\u0438\u0442\u044c \u0432\u0435\u043d\u0442\u0438\u043b\u044f\u0442\u043e\u0440", None))

@@ -86,20 +86,6 @@ QRadioButton {
       </property>
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <item>
-        <widget class="QLabel" name="label">
-         <property name="text">
-          <string>Температура:</string>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QLCDNumber" name="temp_input">
-         <property name="focusPolicy">
-          <enum>Qt::FocusPolicy::StrongFocus</enum>
-         </property>
-        </widget>
-       </item>
-       <item>
         <widget class="QLabel" name="label_2">
          <property name="text">
           <string>Влажность:</string>
@@ -131,16 +117,6 @@ QRadioButton {
           <string>Автоматический</string>
          </property>
         </widget>
-       </item>
-       <item>
-        <widget class="QLabel" name="label_3">
-         <property name="text">
-          <string>Порог t °С</string>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QLineEdit" name="temp_threshold"/>
        </item>
        <item>
         <widget class="QLabel" name="label_4">
